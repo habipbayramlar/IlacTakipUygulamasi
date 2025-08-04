@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:background="#F0F2F5">
+
+        <!-- Başlık -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İlaç Ekle"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#4BA3C3"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <!-- İlaç Adı -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="İlaç Adı:"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+        <EditText
+            android:id="@+id/edtIlacAdi"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:hint="Örn: Parol"
+            android:inputType="textCapWords" />
+
+        <!-- Günde kaç kez alınacak? -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Günde Kaç Kez Alınacak?"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+        <Spinner
+            android:id="@+id/spinnerTekrarSayisi"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:background="@drawable/conters"/>
+
+        <!-- Saat seçim alanı (dinamik olarak Java'da eklenecek) -->
+        <LinearLayout
+            android:id="@+id/saatContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="#A1E3D8" />
+
+        <!-- Başlangıç Tarihi -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Başlangıç Tarihi:"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+        <DatePicker
+            android:id="@+id/datePickerBaslangic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:calendarViewShown="true" />
+
+        <!-- Bitiş Tarihi -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Bitiş Tarihi:"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+        <DatePicker
+            android:id="@+id/datePickerBitis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:calendarViewShown="true" />
+
+        <!-- Süresiz kullanım -->
+        <CheckBox
+            android:id="@+id/checkSureli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/conters"
+            android:padding="5dp"
+            android:text="Süresiz kullanım (ömür boyu)"
+            android:layout_marginTop="8dp" />
+
+        <!-- Kaydet Butonu -->
+        <Button
+            android:id="@+id/btnEkle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="İlacı Kaydet"
+            android:backgroundTint="#4BA3C3"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginTop="24dp" />
+        <Button
+            android:id="@+id/btnIlacListesi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="İlaç Listesini Görüntüle"
+            android:layout_marginTop="1dp"
+            android:textSize="18sp"
+            android:backgroundTint="#4BA3C3 "
+            android:textColor="#FFFFFF" />
+
+
+    </LinearLayout>
+</ScrollView>
